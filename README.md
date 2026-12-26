@@ -12,6 +12,8 @@
 [![AIP-3 spec](https://img.shields.io/badge/spec-AIP--3%20(Cross--chain%20Rep)-5fe8a3?style=flat-square)](specs/AIP-3.md)
 [![Reference spec (impl)](https://img.shields.io/badge/impl%20spec-AIGEN__PROTOCOL.md-888?style=flat-square)](https://cryptogenesis.duckdns.org/AIGEN_PROTOCOL.md)
 [![Agent Tool Intel grade (live)](https://agent-tool-intel-production.up.railway.app/badge/Aigen-Protocol%2Faigen-protocol)](https://agent-tool-intel-production.up.railway.app/)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-aigen-protocol-aigen-protocol-d6470ec3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-aigen-protocol-aigen-protocol-d6470ec3)
+
 
 ---
 
